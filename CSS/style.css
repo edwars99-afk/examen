@@ -1,0 +1,15 @@
+#imagenPregunta {
+    width: 300px;
+    height: 180px;
+    object-fit: contain;
+    display: block;
+    margin: 20px auto;
+}
+
+#instrucciones {
+    display: none;
+}
+
+#grupoPreguntas {
+    display: none;
+}
